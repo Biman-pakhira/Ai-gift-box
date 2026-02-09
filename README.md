@@ -1,128 +1,90 @@
-
 <div align="center">
-	<img src="https://em-content.zobj.net/source/microsoft-teams/363/present_1f381.png" width="80" alt="GiftsFlow Logo" />
-  
-	# GiftsFlow
-  
-	<b>Open-Source Conversational Gifting Platform</b>
-  
-	<i>Chat. Gift. Automate. Celebrate.</i>
-  
-	<br/>
-	<a href="#getting-started"><img src="https://img.shields.io/badge/Getting%20Started-Guide-blue?style=flat-square" /></a>
-	<a href="#license"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" /></a>
-	<a href="https://github.com/your-org/giftsflow/stargazers"><img src="https://img.shields.io/github/stars/your-org/giftsflow?style=flat-square" /></a>
+  <img src="https://em-content.zobj.net/source/microsoft-teams/363/present_1f381.png" width="80" alt="GiftsFlow Logo" />
+
+  # GiftsFlow
+
+  **Open-Source Conversational Gifting Platform**
+
+  _Chat. Gift. Automate. Celebrate._
+
+  <br/>
+
+  <a href="#getting-started">
+    <img src="https://img.shields.io/badge/Getting%20Started-Guide-blue?style=flat-square" />
+  </a>
+  <a href="#license">
+    <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" />
+  </a>
+  <a href="https://github.com/giftsflow/giftsflow/stargazers">
+    <img src="https://img.shields.io/github/stars/giftsflow/giftsflow?style=flat-square" />
+  </a>
 </div>
 
 ---
 
 <p align="center">
-<b>GiftsFlow</b> is the all-in-one, open-source platform for <b>conversational gifting</b>.<br>
-Build magical gifting experiences powered by chat, AI, and automation.<br>
-<i>Start simple. Scale to a gifting ecosystem.</i>
+  <b>GiftsFlow</b> is an all-in-one, open-source platform for <b>conversational gifting</b>.<br/>
+  Build delightful gifting experiences powered by chat, AI, and automation.<br/>
+  <i>Start simple. Scale into a full gifting ecosystem.</i>
 </p>
 
 ---
 
 ## 🚀 Why GiftsFlow?
 
-✨ <b>Personalized gift recommendations</b> — delight every recipient<br>
-💬 <b>Chat-based gifting assistants</b> — WhatsApp, Web, API-first<br>
-🛍️ <b>Gift discovery & selection flows</b> — frictionless and fun<br>
-🎉 <b>Occasion-based gifting</b> — birthdays, anniversaries, festivals<br>
-🏢 <b>Corporate & bulk gifting</b> — campaigns, automation, analytics<br>
-📊 <b>Gifting insights</b> — engagement, conversion, and more<br>
+✨ **Personalized gift recommendations** — delight every recipient  
+💬 **Chat-based gifting assistants** — Web, WhatsApp, API-first  
+🛍️ **Gift discovery & selection flows** — frictionless and intuitive  
+🎉 **Occasion-based gifting** — birthdays, anniversaries, festivals  
+🏢 **Corporate & bulk gifting** — campaigns, automation, analytics  
+📊 **Actionable insights** — engagement, conversion, and performance  
 
 ---
 
 ## 🧠 Philosophy
 
-Gifting is emotional. Systems are complex. <br>
-<b>GiftsFlow</b> makes it simple:
+Gifting is emotional. Systems are complex.  
+**GiftsFlow** makes it simple:
 
 <div align="center">
-<b>Intent → Conversation → Recommendation → Action</b>
+
+**Intent → Conversation → Recommendation → Action**
+
 </div>
 
 ---
 
 ## 🏗️ Tech Stack
 
-<table>
-	<tr><td><b>Frontend</b></td><td>Next.js</td></tr>
-	<tr><td><b>Backend</b></td><td>API-first (Next.js / Serverless)</td></tr>
-	<tr><td><b>AI</b></td><td>OpenAI (LLM-powered chat & recommendations)</td></tr>
-	<tr><td><b>Vector Store</b></td><td>Pinecone (semantic search & memory)</td></tr>
-	<tr><td><b>Database</b></td><td>MongoDB / PostgreSQL (configurable)</td></tr>
-	<tr><td><b>Deployment</b></td><td>Vercel</td></tr>
-	<tr><td><b>SDK</b></td><td>Vercel AI SDK</td></tr>
-</table>
+| Layer        | Technology |
+|-------------|------------|
+| **Frontend** | Next.js |
+| **Backend**  | API-first (Next.js / Serverless) |
+| **AI**       | OpenAI (LLM-powered chat & recommendations) |
+| **Vector DB**| Pinecone (semantic search & memory) |
+| **Database** | MongoDB / PostgreSQL (configurable) |
+| **Deployment** | Vercel |
+| **SDK** | Vercel AI SDK |
 
-<sub>Database and infra choices are intentionally flexible.</sub>
+<sub>Infrastructure choices are intentionally flexible.</sub>
 
 ---
 
 ## 📦 Key Modules (Planned)
 
-- <b>Chat Engine</b> — Conversational flows & intent handling
-- <b>Gift Catalog</b> — Products, bundles, metadata
-- <b>Recommendation Engine</b> — AI + rules-based logic
-- <b>Workflow Builder</b> — Occasion & campaign flows
-- <b>User Context Store</b> — Preferences, history, memory
-- <b>Analytics</b> — Engagement & conversion insights
+- **Chat Engine** — conversational flows & intent detection  
+- **Gift Catalog** — products, bundles, metadata  
+- **Recommendation Engine** — AI + rules-based logic  
+- **Workflow Builder** — occasions & campaign automation  
+- **User Context Store** — preferences, history, memory  
+- **Analytics** — engagement & conversion insights  
 
 ---
 
 ## 🛠️ Getting Started
 
 ```bash
-git clone https://github.com/your-org/giftsflow.git
+git clone https://github.com/giftsflow/giftsflow.git
 cd giftsflow
 npm install
 npm run dev
-```
-
-<sub>Detailed setup docs coming soon.</sub>
-
----
-
-## 🌱 Roadmap
-
-- Basic chat interface
-- Gift dataset integration
-- Recommendation logic (AI + rules)
-- Admin dashboard (catalog & flows)
-- Multi-channel support
-- Plugin & extension system
-
----
-
-## 🤝 Contributing
-
-GiftsFlow is <b>open-source</b> and <b>community-driven</b>!<br>
-We welcome:
-
-- Developers
-- Designers
-- Product thinkers
-- Gifting & commerce experts
-
-Start with:
-- Issues
-- Feature ideas
-- Documentation improvements
-
----
-
-## 🧭 Vision
-
-<b>Today:</b> Gifting<br>
-<b>Tomorrow:</b> Conversational Commerce Infrastructure
-
-GiftsFlow aims to become the <b>open protocol for gifting workflows</b>.
-
----
-
-## 📄 License
-
-MIT License
